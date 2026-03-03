@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="5f02930d-b784-4d6b-bb3b-4cd82c5a16bb" name="ECHO (Library)" url="http://echo.dasa.r.mil.uk">
+        <fileTransfer host="echo.dasa.r.mil.uk" port="22" rootFolder="/var/www/html/libraries_php/" accessType="SFTP">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" />
+          </advancedOptions>
+          <option name="port" value="22" />
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
